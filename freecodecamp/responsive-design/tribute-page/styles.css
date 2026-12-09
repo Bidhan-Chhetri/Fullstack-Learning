@@ -1,0 +1,47 @@
+#main {
+    width: 90%;
+    margin: 50px auto;
+    background-color: whitesmoke;
+    text-align: center;
+    font-family: 'Open Sans', sans-serif;
+}
+
+#image {
+    max-width: 100%;
+    margin: auto;
+}
+
+#title {
+    font-size: 40px;
+    font-weight: bolder;
+}
+
+#heading-p {
+    font-size: 20px;
+}
+
+#img-div {
+    background-color: white;
+    padding: 25px 20px;
+}
+
+#image {
+    display: block;
+}
+
+#img-caption {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 20px 0 0 0;
+}
+
+#tribute-info {
+    font-size: 25px;
+    font-weight: 600;
+    padding: 15px 20px;
+}
+
+#tribute-link {
+    color: blue;
+}
+
