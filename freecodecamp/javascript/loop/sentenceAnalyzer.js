@@ -3,6 +3,8 @@ const prompt = PromptSync();
 
 const sentence = prompt("Enter the string to analyze sentence: ");
 
+// This show the vowel count of sentence
+
 function getVowelCount(sentence) {
   const vowels = "aeiou";
   let count = 0;
@@ -14,9 +16,10 @@ function getVowelCount(sentence) {
   }
   return count;
 }
-
-const vowelCount = getVowelCount("Apples are tasty fruits");
+const vowelCount = getVowelCount(sentence);
 console.log(`Vowel Count: ${vowelCount}`);
+
+// This show consonant count of sentence
 
 function getConsonantCount(sentence) {
   const consonants = "bcdfghjklmnpqrstvwxyz";
@@ -29,9 +32,10 @@ function getConsonantCount(sentence) {
   }
   return count;
 }
-
 const consonantCount = getConsonantCount(sentence);
 console.log(`Consonant Count: ${consonantCount}`);
+
+// This show the punctuation count in the sentence
 
 function getPunctuationCount(sentence) {
   const punctuations = ".,!?;:-()[]{}\"'–";
@@ -44,9 +48,10 @@ function getPunctuationCount(sentence) {
   }
   return count;
 }
-
 const punctuationCount = getPunctuationCount(sentence);
 console.log(`Punctuation Count: ${punctuationCount}`);
+
+// This show the total word in sentence
 
 function getWordCount(sentence) {
   const sentenceArray = sentence.trim();
@@ -57,6 +62,5 @@ function getWordCount(sentence) {
     return (sentenceArray.split(" ")).length
   }
 }
-
 const wordCount = getWordCount(sentence);
 console.log(`Word Count: ${wordCount}`);
