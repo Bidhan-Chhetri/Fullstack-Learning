@@ -1,0 +1,85 @@
+h1 {
+  text-align: center;
+}
+
+table {
+  margin: 0 auto;
+}
+
+table,
+tr,
+td,
+th {
+  border-collapse: collapse;
+}
+
+thead tr th {
+  background-image: linear-gradient(
+    135deg,
+    rgb(158, 190, 200) 50%,
+    rgb(207, 207, 226) 100%
+  );
+  padding: 0.5rem;
+}
+
+tr[class="read"] {
+  background-image: linear-gradient(135deg, #e0f2fe 0%, #dcfce7 100%);
+}
+
+tr[class="to-read"] {
+  background-image: linear-gradient(to right, #fef3c7, #fde68a, #fed7aa);
+}
+
+tr[class="in-progress"] {
+  background-image: linear-gradient(120deg, #f3e8ff 0%, #e0e7ff 100%);
+}
+
+span {
+  display: inline-block;
+}
+
+tr[class="to-read"] span[class="status"] {
+  border: 1px solid #e8b274;
+  background-image: linear-gradient(to right, #f3c715, #ffd83a, #fed7aa);
+  border-radius: 15%;
+}
+
+tr[class="read"] span[class="status"] {
+  border: 1px solid #a1cfeb;
+  background-image: linear-gradient(135deg, #c2e8ff 0%, #d2fee1 100%);
+  border-radius: 15%;
+}
+
+tr[class="in-progress"] span[class="status"] {
+  border: 1px solid #b9a1d2;
+  background-image: linear-gradient(120deg, #d8bef3 0%, #b2c3fa 100%);
+  border-radius: 15%;
+}
+
+span[class="status"],
+span[class^="rate"] {
+  height: 30px;
+  width: 100px;
+  padding: 0.4rem 0.5rem;
+}
+
+span[class^="rate"] > span {
+  height: 20px;
+  width: 20px;
+  border: 1px solid black;
+  border-radius: 50%;
+  margin: 0 0.29rem;
+  background-color: whitesmoke;
+}
+
+span[class~="one"] :first-child {
+  background-image: linear-gradient(135deg, #fde047, #f59e0b);
+}
+
+span[class~="two"] :nth-child(-n + 2) {
+  background-image: linear-gradient(135deg, #fde047, #f59e0b);
+}
+
+span[class~="three"] span {
+  background-image: linear-gradient(135deg, #fde047, #f59e0b);
+}
