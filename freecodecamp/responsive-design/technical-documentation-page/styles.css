@@ -1,3 +1,6 @@
+* {
+  font-size: 1.2rem;
+}
 body {
   display: flex;
   color: rgb(80, 75, 75);
@@ -56,12 +59,15 @@ code {
 }
 
 @media (max-width: 630px) {
+  * {
+    font-size: 1.1rem;
+  }
   body {
     display: block;
   }
   #navbar {
     position: static;
-    width: 100vw;
+    width: calc(100% + 3rem);
     height: auto;
   }
   #navbar > .nav-link:last-child {
